@@ -1,6 +1,7 @@
 # Smart E-Commerce Customer Behaviour Analysis and Shopping Journey Intelligence Using Python
 
-A final-year Data Science & Business Intelligence academic project built in **Jupyter Notebook (`.ipynb`)** using Python to analyze online shopping clickstream behaviour, sequential browsing journeys, and unsupervised session segmentation on the **e-shop clothing 2008** dataset.
+ 
+E-commerce-clickstream-and-customer-behavior-analysis built in **Jupyter Notebook (`.ipynb`)** using Python to analyze online shopping clickstream behaviour, sequential browsing journeys, and unsupervised session segmentation on the **e-shop clothing 2008** dataset.
 
 > **Scope Note:** The dataset records anonymous **browsing clicks** (`165,474` click events across `24,026` sessions) and does **not** contain purchase, checkout, or revenue records. All metrics, visualizations, and cluster personas strictly describe browsing behaviour and product interest.
 

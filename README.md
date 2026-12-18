@@ -14,7 +14,7 @@ E-commerce-clickstream-and-customer-behavior-analysis built in **Jupyter Noteboo
 | `ecommerce_customer_behaviour_analysis.ipynb` | Complete executable Jupyter Notebook (Modules 1–11) with code, tables, 21 embedded plots, K-Means clustering, and insights |
 | `e-shop clothing 2008.csv` | Semicolon-separated (`;`) clickstream dataset (`165,474` rows × `14` columns) |
 | `Customer_behaviour_analysis.pptx` | Project presentation slides |
-| `E_Commerce_Clickstream_Customer_Behaviour_Analysis_Report.pdf` | Academic project report |
+| `E_Commerce_Clickstream_Customer_Behaviour_Analysis_Report.pdf` | project report |
 
 ---
 
